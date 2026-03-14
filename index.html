@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profit Loss Management</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<div class="heading">
+    <h2>Profit Loss Management System.</h2>
+</div>
+
+<div class="container">
+
+    <div class="cards">
+        <div class="card green">
+            <h3>Total Income</h3>
+            <h2 id="totalIncome">0 Rs</h2>
+        </div>
+
+        <div class="card red">
+            <h3>Total Expense</h3>
+            <h2 id="totalExpense">0 Rs</h2>
+        </div>
+
+        <div class="card blue">
+            <h3>Total Profit</h3>
+            <h2 id="totalProfit">0 Rs</h2>
+        </div>
+    </div>
+
+    <form onsubmit="getItems(); return false">
+
+        <input type="text" id="ItemName" placeholder="Enter Item Name" required>
+
+        <input type="number" id="Amount" placeholder="Enter Amount" required>
+
+        
+       <div class="type-buttons">
+    <button type="button" id="buyBtn" class="active" onclick="setType('Loss')">BUY</button>
+    <button type="button" id="sellBtn" onclick="setType('Profit')">SELL</button>
+</div>
+
+
+        <button type="submit" class="addBtn">Add</button>
+
+    </form>
+
+    <div id="listDetail"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
